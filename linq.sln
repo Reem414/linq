@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "linq", "linq\linq.csproj", "{0E85BD28-50FD-4006-8BEE-77F7656C383A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0E85BD28-50FD-4006-8BEE-77F7656C383A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E85BD28-50FD-4006-8BEE-77F7656C383A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E85BD28-50FD-4006-8BEE-77F7656C383A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E85BD28-50FD-4006-8BEE-77F7656C383A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {051E569F-9DF7-4B6B-9DCD-644F78456E3F}
+	EndGlobalSection
+EndGlobal
